@@ -1,24 +1,26 @@
 # Dependencies
 node_modules/
 
-# Build
+# Build output
 dist/
 build/
-.next/
-out/
+*.tsbuildinfo
 
 # Environment variables
 .env
 .env.*
 !.env.example
 
-# Cache
-*.tsbuildinfo
-.next/
+# Prisma
+generated/prisma
 
 # Logs
 *.log
 logs/
+
+# Tests
+coverage/
+.nyc_output/
 
 # IDE
 .vscode/
@@ -27,6 +29,3 @@ logs/
 # OS
 .DS_Store
 Thumbs.db
-
-# Testing
-coverage/
