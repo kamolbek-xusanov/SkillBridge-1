@@ -43,6 +43,8 @@ export class AssessmentsService {
             where: { id }
         })
 
-        return assessment
+        return {
+            message: `id: ${id} öçirildi`
+        }
     }
 }
